@@ -1,0 +1,342 @@
+[
+ {
+  "n": 1,
+  "id": "0180",
+  "gore_place": 1,
+  "place_per_judge": [
+   1,
+   1,
+   6
+  ],
+  "original_size": [
+   917,
+   1280
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/67630.html"
+ },
+ {
+  "n": 2,
+  "id": "1148",
+  "gore_place": 2,
+  "place_per_judge": [
+   8,
+   21,
+   2
+  ],
+  "original_size": [
+   893,
+   1280
+  ],
+  "child": true,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/141252.html"
+ },
+ {
+  "n": 3,
+  "id": "0958",
+  "gore_place": 5,
+  "place_per_judge": [
+   8,
+   21,
+   23
+  ],
+  "original_size": [
+   1280,
+   720
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/141225.html"
+ },
+ {
+  "n": 4,
+  "id": "0264",
+  "gore_place": 8,
+  "place_per_judge": [
+   19,
+   1,
+   31
+  ],
+  "original_size": [
+   844,
+   1024
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/104813.html"
+ },
+ {
+  "n": 5,
+  "id": "0329",
+  "gore_place": 9,
+  "place_per_judge": [
+   4,
+   21,
+   37
+  ],
+  "original_size": [
+   719,
+   1280
+  ],
+  "child": false,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/141655.html"
+ },
+ {
+  "n": 6,
+  "id": "0164",
+  "gore_place": 10,
+  "place_per_judge": [
+   69,
+   1,
+   3
+  ],
+  "original_size": [
+   1280,
+   960
+  ],
+  "child": false,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/1000010264.html"
+ },
+ {
+  "n": 7,
+  "id": "0281",
+  "gore_place": 15,
+  "place_per_judge": [
+   10,
+   85,
+   37
+  ],
+  "original_size": [
+   960,
+   1280
+  ],
+  "child": false,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/141790.html"
+ },
+ {
+  "n": 8,
+  "id": "0101",
+  "gore_place": 16,
+  "place_per_judge": [
+   85,
+   21,
+   21
+  ],
+  "original_size": [
+   1284,
+   1247
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/1000047865.html"
+ },
+ {
+  "n": 9,
+  "id": "0447",
+  "gore_place": 20,
+  "place_per_judge": [
+   75,
+   74,
+   8
+  ],
+  "original_size": [
+   1029,
+   1280
+  ],
+  "child": true,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/67104.html"
+ },
+ {
+  "n": 10,
+  "id": "1323",
+  "gore_place": 22,
+  "place_per_judge": [
+   42,
+   130,
+   7
+  ],
+  "original_size": [
+   1080,
+   1116
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/97684.html"
+ },
+ {
+  "n": 11,
+  "id": "0191",
+  "gore_place": 24,
+  "place_per_judge": [
+   136,
+   1,
+   10
+  ],
+  "original_size": [
+   1343,
+   1350
+  ],
+  "child": false,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/1000086167.html"
+ },
+ {
+  "n": 12,
+  "id": "0385",
+  "gore_place": 27,
+  "place_per_judge": [
+   117,
+   21,
+   18
+  ],
+  "original_size": [
+   1280,
+   794
+  ],
+  "child": true,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/95672.html"
+ },
+ {
+  "n": 13,
+  "id": "0165",
+  "gore_place": 28,
+  "place_per_judge": [
+   70,
+   85,
+   18
+  ],
+  "original_size": [
+   1024,
+   1280
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/38031.html"
+ },
+ {
+  "n": 14,
+  "id": "0175",
+  "gore_place": 30,
+  "place_per_judge": [
+   130,
+   1,
+   63
+  ],
+  "original_size": [
+   958,
+   1280
+  ],
+  "child": false,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/141098.html"
+ },
+ {
+  "n": 15,
+  "id": "1028",
+  "gore_place": 34,
+  "place_per_judge": [
+   96,
+   93,
+   34
+  ],
+  "original_size": [
+   1028,
+   1285
+  ],
+  "child": false,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/1000086200.html"
+ },
+ {
+  "n": 16,
+  "id": "1919",
+  "gore_place": 35,
+  "place_per_judge": [
+   192,
+   21,
+   23
+  ],
+  "original_size": [
+   720,
+   1280
+  ],
+  "child": true,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/158152.html"
+ },
+ {
+  "n": 17,
+  "id": "2103",
+  "gore_place": 40,
+  "place_per_judge": [
+   70,
+   195,
+   37
+  ],
+  "original_size": [
+   1341,
+   1350
+  ],
+  "child": false,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/1000051602.html"
+ },
+ {
+  "n": 18,
+  "id": "1037",
+  "gore_place": 47,
+  "place_per_judge": [
+   52,
+   228,
+   95
+  ],
+  "original_size": [
+   960,
+   1280
+  ],
+  "child": false,
+  "identifiable_face": false,
+  "archive_url": "https://archivegenocide.com/v/1000081002.html"
+ },
+ {
+  "n": 19,
+  "id": "1666",
+  "gore_place": 57,
+  "place_per_judge": [
+   143,
+   143,
+   63
+  ],
+  "original_size": [
+   1080,
+   1080
+  ],
+  "child": false,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/155591.html"
+ },
+ {
+  "n": 20,
+  "id": "0794",
+  "gore_place": 93,
+  "place_per_judge": [
+   74,
+   366,
+   103
+  ],
+  "original_size": [
+   1024,
+   768
+  ],
+  "child": true,
+  "identifiable_face": true,
+  "archive_url": "https://archivegenocide.com/v/106467.html"
+ }
+]
